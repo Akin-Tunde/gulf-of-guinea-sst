@@ -48,7 +48,7 @@ gulf-of-guinea-sst/
 ├── LICENSE                      # MIT
 ├── requirements.txt             # pinned analysis dependencies
 ├── data/
-│   ├── gog_sst_all.nc           # 2005–2025 daily SST (time × lat × lon), built by pipeline
+│   ├── gog_sst_all.nc           # 2005–2025 daily SST (time × lat × lon); gitignored (>100 MB) — rebuilt by pipeline
 │   ├── raw/                     # one NetCDF per year (built by download pipeline)
 │   ├── gog_sst_stats.csv        # annual basin means, MHW counts, upwelling Aug–Sep means
 │   └── *.npy / *.npz            # intermediate series (trends, MHW days/events, site SST)
